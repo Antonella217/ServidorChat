@@ -48,7 +48,9 @@ El servidor quedará escuchando en el puerto configurado (por defecto 5000). Lue
 
 ## 👤 Autora
 
-Antonella — Arquitectura de Software
+Antonella — Taller de programacion
+
+## foto
 
 <img width="1313" height="507" alt="image" src="https://github.com/user-attachments/assets/4f910110-6c73-489e-9d5a-886599b5fd00" />
 
